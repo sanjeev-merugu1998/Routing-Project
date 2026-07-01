@@ -1,0 +1,17 @@
+<div>
+
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+        </tr>
+
+        <tr *ngFor="let s of students">
+            <td>{{s.id}}</td>
+
+            <td>
+                <a [routerLink]="['/students',s.id]">{{s.name}}</a>
+            </td>
+        </tr>
+    </table>
+</div>
